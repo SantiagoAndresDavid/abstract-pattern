@@ -7,7 +7,7 @@
       "installGradle": true,
       "installMaven": false
     },
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "19"
     },
     "ghcr.io/devcontainers-extra/features/angular-cli:2": {},
